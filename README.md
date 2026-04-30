@@ -85,7 +85,7 @@ The app will open at `http://localhost:8888`.
 5. Deploy!
 
 ### 🔗 Live Demo
-> _Add your deployed URL here_
+> _kshitijsirpersonachatbot.netlify.app
 
 ---
 
