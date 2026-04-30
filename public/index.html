@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Scaler Persona Chatbot — Talk to Scaler Legends</title>
+  <meta name="description" content="Chat with AI personas of Scaler/InterviewBit personalities — Anshuman Singh, Abhimanyu Saxena, and Kshitij Mishra." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <!-- Header -->
+    <header class="header">
+      <div class="header__brand">
+        <div class="header__logo">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+          </svg>
+        </div>
+        <h1 class="header__title">Scaler Persona Chat</h1>
+      </div>
+      <div class="header__active-persona" id="activePersonaBadge">
+        <span class="header__persona-dot"></span>
+        <span id="activePersonaName">Anshuman Singh</span>
+      </div>
+    </header>
+
+    <!-- Persona Switcher -->
+    <nav class="persona-switcher" id="personaSwitcher">
+      <button class="persona-btn persona-btn--active" data-persona="anshuman" id="btn-anshuman">
+        <div class="persona-btn__avatar">AS</div>
+        <div class="persona-btn__info">
+          <span class="persona-btn__name">Anshuman Singh</span>
+          <span class="persona-btn__role">Engineering & Tech</span>
+        </div>
+      </button>
+      <button class="persona-btn" data-persona="abhimanyu" id="btn-abhimanyu">
+        <div class="persona-btn__avatar">AX</div>
+        <div class="persona-btn__info">
+          <span class="persona-btn__name">Abhimanyu Saxena</span>
+          <span class="persona-btn__role">Co-founder & Strategy</span>
+        </div>
+      </button>
+      <button class="persona-btn" data-persona="kshitij" id="btn-kshitij">
+        <div class="persona-btn__avatar">KM</div>
+        <div class="persona-btn__info">
+          <span class="persona-btn__name">Kshitij Mishra</span>
+          <span class="persona-btn__role">Academics & Mentoring</span>
+        </div>
+      </button>
+    </nav>
+
+    <!-- Chat Area -->
+    <main class="chat" id="chatArea">
+      <!-- Welcome message injected by JS -->
+    </main>
+
+    <!-- Suggestion Chips -->
+    <div class="suggestions" id="suggestionsArea">
+      <!-- Injected by JS -->
+    </div>
+
+    <!-- Input Area -->
+    <footer class="input-area">
+      <div class="input-area__wrapper">
+        <textarea
+          class="input-area__field"
+          id="messageInput"
+          placeholder="Ask something..."
+          rows="1"
+          maxlength="2000"
+        ></textarea>
+        <button class="input-area__send" id="sendBtn" aria-label="Send message">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="22" y1="2" x2="11" y2="13"/>
+            <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+          </svg>
+        </button>
+      </div>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

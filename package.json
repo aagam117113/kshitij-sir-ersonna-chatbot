@@ -1,0 +1,15 @@
+{
+  "name": "persona-chatbot",
+  "version": "1.0.0",
+  "description": "Persona-based AI chatbot with Scaler/InterviewBit personalities",
+  "scripts": {
+    "dev": "netlify dev",
+    "build": "echo 'Static site, no build needed'"
+  },
+  "dependencies": {
+    "@netlify/functions": "^2.0.0"
+  },
+  "devDependencies": {
+    "netlify-cli": "^17.0.0"
+  }
+}
